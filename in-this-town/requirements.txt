@@ -1,0 +1,9 @@
+# python -m pip install --only-binary :all: -r requirements.txt
+# (or just run: python tools/doctor.py --fix)
+numpy
+scipy
+pillow
+soundfile
+pocketsphinx
+kokoro-onnx
+imageio-ffmpeg

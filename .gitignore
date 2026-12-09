@@ -1,0 +1,18 @@
+# video work, never committed: these get very large
+*.mp4
+*.mov
+*.wav
+*.jpg
+*.png
+frames/
+audio/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# sound libraries the user adds themselves (licences differ per pack)
+in-this-town/assets/sfx/
+
+# but do keep the example script
+!in-this-town/templates/video/script.txt
