@@ -15,6 +15,12 @@ One shot per script line. The camera is a player's camera: wide lens, above head
 Every shot moves a little: `from` and `to` about 1.5-3 studs apart, pushing in for tension, pulling out for a
 reveal. A still camera looks dead in a Short. Eye height is about 4.2-5.2 studs for a child, 5-6 for an adult.
 
+**The first two shots carry the video.** Measured retention (see `references/story.md`) shows the first
+~12 seconds lose the most viewers on every video made so far. So the opening shot is already close on the hero
+with the rule readable (the counter, object or sign fills the lower half), already moving, and it changes
+angle by about the 3-second mark — no slow single push on a wide establishing shot. Spend your best framing
+here, not on the climax.
+
 - `punch = word time` on the shot for the moment a number drops or a shock lands.
 - Cut on the word, not between sentences: a shot ends at `A.L[k]` of the next line.
 - Never cut twice inside one sentence, and never hold one angle longer than three seconds.

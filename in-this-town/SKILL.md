@@ -20,9 +20,12 @@ stop and fix that first.
 
 These come from videos that were made, published and measured. Breaking one has cost a video before.
 
-1. **Length 1:45 to 2:00.** About 500-580 words. 68 seconds was rejected as too short.
-2. **Frame 0 shows the hero large, already moving, with the rule visible on them** (a counter on the chest, an
-   object, a sign). Never open on a calm wide shot or the back of a head.
+1. **Length about 1:45**, up to 2:00 only if every second earns it. 500-580 words. 68 s was too short; the
+   measured 2:01 video lost viewers the whole back half, so do not pad toward 2:00.
+2. **The first 12 seconds are the whole game.** Measured retention shows every video leaks hardest here and
+   scores worst against peer videos here. Frame 0 shows the hero large, already moving, with the rule visible
+   on them (a counter on the chest, an object, a sign) *and* the first spoken line plants the mystery the
+   ending answers. Never a calm wide shot, the back of a head, or a line that only states the rule.
 3. **One rule, one hero, one running mechanic.** The best-performing video had a live counter on the hero's body.
 4. **Eight beats, with the loophole planted in the first 20%** (`references/story.md`). The twist must be the
    hero *using* that planted detail. No loophole planted = rewrite the script.
