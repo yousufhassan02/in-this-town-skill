@@ -45,7 +45,7 @@ You do **not** need: Blender, a GPU, a paid voice, any API key, or any asset sho
 **From a clone (works everywhere):**
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USER/in-this-town-skill.git
+git clone https://github.com/yousufhassan02/in-this-town-skill.git
 cd in-this-town-skill
 ./install.sh --deps            # Windows: python install.py --deps
 ```
@@ -53,11 +53,11 @@ cd in-this-town-skill
 **One line, if you have `git` and a shell:**
 
 ```bash
-REPO=https://github.com/YOUR-GITHUB-USER/in-this-town-skill.git \
-  sh -c "$(curl -fsSL https://raw.githubusercontent.com/YOUR-GITHUB-USER/in-this-town-skill/main/install.sh)" -- --deps
+REPO=https://github.com/yousufhassan02/in-this-town-skill.git \
+  sh -c "$(curl -fsSL https://raw.githubusercontent.com/yousufhassan02/in-this-town-skill/main/install.sh)" -- --deps
 ```
 
-**Or just tell your agent:** *"Install the skill from https://github.com/YOUR-GITHUB-USER/in-this-town-skill
+**Or just tell your agent:** *"Install the skill from https://github.com/yousufhassan02/in-this-town-skill
 and set it up."* It will clone the repository, run the installer and the checker, and walk you through the
 Studio settings.
 
