@@ -12,7 +12,7 @@ dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 
 if [ ! -f "$dir/install.py" ]; then
 	# started outside a clone (for example piped from curl): fetch the repository first
-	: "${REPO:?Set REPO to this repository's git URL, or run ./install.sh from inside a clone.}"
+	: "${REPO:?Set REPO to the repository git URL, or run ./install.sh from inside a clone.}"
 	tmp=$(mktemp -d)
 	trap 'rm -rf "$tmp"' EXIT INT TERM
 	echo "cloning $REPO ..."
